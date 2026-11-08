@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>{{ page.title }}</title>
+    {% for i in site.styles %}
+    <link rel="stylesheet" href="{{ i }}">
+    {% endfor %}
+    {% for i in page.styles %}
+    <link rel="stylesheet" href="{{ i }}">
+    {% endfor %}
+    {% if page.icon %}
+    <link rel="icon" href="{{ page.icon }}">
+    {% else %}
+    <link rel="icon" href="{{ site.icon }}">
+    {% endif %}
+</head>
+
+<body>
+    <nav>
+        <div class="col-6">
+            <a href="/">Home</a>
+        </div>
+        <div class="col-6 text-right">
+            <a href="https://github.com/pludunn/pludunn.github.io">GitHub</a>
+        </div>
+    </nav>
+    <select id="theme">
+        <option value="light">System</option>
+        <option value="nil">Light</option>
+        <option value="dark">Dark</option>
+        <option value="sepia">Sepia</option>
+        <option value="milligram">Milligram</option>
+        <option value="pure">Pure</option>
+        <option value="sakura">Sakura</option>
+        <option value="skeleton">Skeleton</option>
+        <option value="bootstrap">Bootstrap</option>
+        <option value="medium">Medium</option>
+        <option value="tufte">Tufte</option>
+    </select>
+    <main>{{ content }}</main>
+    <footer>
+        <blockquote>
+            Public Domain.
+        </blockquote>
+    </footer>
+    {% for i in site.scripts %}
+    <script src="{{ i }}"></script>
+    {% endfor %}
+    {% for i in page.scripts %}
+    <script src="{{ i }}"></script>
+    {% endfor %}
+</body>
+
+</html>

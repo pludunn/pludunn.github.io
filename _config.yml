@@ -1,0 +1,14 @@
+exclude:
+- LICENSE
+- README.md
+scripts:
+- https://unpkg.com/js-cookie/dist/js.cookie.min.js
+- https://unpkg.com/@highlightjs/cdn-assets/highlight.min.js
+- /script.js
+styles:
+- https://classless.de/classless.css
+- https://classless.de/addons/bootless.css
+- https://classless.de/addons/hljs-style.css
+- https://classless.de/addons/tabbox.css
+- https://classless.de/addons/themes.css
+icon: /icon.png
